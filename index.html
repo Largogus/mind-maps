@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интеллект-карта: Законы Ньютона</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/icon.jpg">
+</head>
+
+<body>
+    <div class="board-container">
+        <img id="mem" src="img/mem.jpg">
+        <div class="board" id="board">
+            <svg id="line-layer">
+                <line id="l1"/><line id="l2"/><line id="l3"/><line id="l4"/>
+                <line id="l5"/><line id="l6"/><line id="l7"/><line id="l8"/>
+                <line id="l9"/><line id="l10"/><line id="l11"/><line id="l12"/>
+                <line id="l13"/><line id="l14"/><line id="l15"/><line class="n3" id="l16"/>
+                <line class="n3" id="l17"/><line class="n3" id="l18"/>
+            </svg>
+
+            <button class="node-b" id="main" style="top:50px; left:850px;">3 Закона Ньютона</button>
+
+            <div class="node" id="n1_1" style="top:200px; left:150px;">1-ый закон: Инерции</div>
+            <button class="node-b" id="n1_2" style="top:350px; left:170px;">Формулировка</button>
+            <button class="node-b" id="n1_3" style="top:500px; left:170px;">Инерция, ИСО</button>
+            <button class="node-b" id="n1_4" style="top:650px; left:185px;">Примеры</button>
+            <button class="node-b" id="n1_5" style="top:800px; left:40px;">Торможение</button>
+            <button class="node-b" id="n1_6" style="top:800px; left:300px;">Встряхивание</button>
+
+            <div class="node" id="n2_1" style="top:250px; left:850px;">2-ой закон: F = ma</div>
+            <button class="node-b" id="n2_2" style="top:400px; left:860px;">Формулировка</button>
+            <button class="node-b" id="n2_3" style="top:550px; left:880px;">F = m * a</button>
+            <button class="node-b" id="n2_4" style="top:700px; left:880px;">Примеры</button>
+            <div class="node" id="n3" style="top: 850px; left: 740px;">Разгон тележки</div>
+            <div class="node" id="n3" style="top: 850px; left: 980px;">Падение тела</div>
+
+            <div class="node" id="n3_1" style="top:200px; left:1500px;">3-ий закон: Действия</div>
+            <button class="node-b" id="n3_2" style="top:350px; left:1525px;">Формулировка</button>
+            <button class="node-b" id="n3_3" style="top:500px; left:1550px;">F₁₂ = F₂₁</button>
+            <button class="node-b" id="n3_4" style="top:650px; left:1545px;">Примеры</button>
+            <div class="node" id="n3_5" style="top:800px; left:1400px;">Ходьба</div>
+            <button class="node-b" id="n3_6" style="top:800px; left:1600px;">Реактивное движение</button>
+        </div>
+    </div>
+
+    <dialog id="dialog">
+        <div id="dialog-div">
+        </div>
+        <button id="btn-close">Закрыть</button>
+    </dialog>
+
+    <script src="code.js"></script>
+</body>
+</html>

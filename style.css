@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    height: 100vh;
+    background: linear-gradient(90deg, #000000,#0d1521,#070e18);
+    color: whitesmoke
+}
+
+.board-container {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    cursor: grab;
+    position: relative;
+}
+
+.board-container:active {
+    cursor: grab;
+}
+
+#board {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1920px;
+    height: 1000px;
+    background: linear-gradient(90deg, #bdbdbd,#dedede,#ffffff);
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    padding: 40px;
+    transform-origin: 0 0;
+    transition: transform 0.1s ease-out;
+}
+
+.node {
+    position: fixed;
+    padding: 20px 30px;
+    background: white;
+    color: #222;
+    border: none;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+#line-layer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 2000px;
+    height: 1200px;
+    pointer-events: none;
+}
+
+svg line {
+    stroke: #ffffff;
+    stroke-width: 3;
+}
+
+.n3 {
+    stroke: #bdbdbd;
+}
+
+.node-b {
+    position: fixed;
+    font-size: 1em;
+    padding: 20px 30px;
+    background: white;
+    color: #222;
+    border: none;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.node-b:active {
+    background: #e0e0e0;
+    transition: transform 0.1s ease-out;
+    transform: translateY(3px);
+}
+
+.node-b:hover {
+    background: #e0e0e0;
+}
+
+#dialog {
+    position: fixed; 
+    top: 25vh;
+    left: 25vw;
+    width: 50vw;
+    height: 50vh;
+    border: none;
+    border-radius: 8px;
+    padding: 0;
+    box-shadow: 30px 10px 0px rgba(0,0,0,0.25);
+    background: linear-gradient(90deg, #bdbdbd,#dedede,#ffffff);
+}
+
+#dialog-div {
+    width: 100%;
+    height: calc(100% - 56px);
+    display: flex;
+    font-size: 2em;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+#btn-close {
+    position: absolute; 
+    width: 10%;
+    height: 6%;
+    font-size: 1em;
+    border: none;
+    top: 90%; 
+    left:45%;
+}
+
+#mem {
+    position: absolute;
+    left: 35%;
+}
+
+@media (max-width: 1024px) {
+    #dialog {
+        top: 15vh;
+        left: 15vw;
+        width: 75vw;
+        height: 75vh;
+    }
+
+    #btn-close {
+        width: 20%;
+        height: 8%;
+    }
+}
